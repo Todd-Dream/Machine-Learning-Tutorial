@@ -62,8 +62,8 @@ ________________________
 ###### [随机森林回归](./15.集成学习/1.随机森林/随机森林回归.py)
 
 ###### ExtraTrees
-###### [ExtraTrees分类](./15.集成学习/2.ExtraTrees/ExtraTrees分类.py)
-###### [ExtraTrees回归](./15.集成学习/2.ExtraTrees/ExtraTrees回归.py)
+###### [ExtraTrees分类](./15.集成学习/2.ExtraTress/ExtraTrees分类.py)
+###### [ExtraTrees回归](./15.集成学习/2.ExtraTress/ExtraTrees回归.py)
 
 ###### 孤立森林
 ###### [孤立森林](./15.集成学习/3.孤立森林/孤立森林.py)
